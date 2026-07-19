@@ -1,0 +1,6 @@
+{
+  "name": "Hikima AI",
+  "description": "An elite, world-class multi-model AI assistant powered by Gemini 3.1 Pro with High Thinking Mode, live Google search grounding, high-quality image generation, and native text-to-speech, localized perfectly in Hausa and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
